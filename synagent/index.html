@@ -74,29 +74,26 @@
               <span class="author-block">
                 <a href="https://zhanghongwen.cn" target="_blank">Hongwen Zhang</a><sup>3</sup>,</span>
               <span class="author-block">
-                <a href="https://yunliansun.github.io/">Yunlian Sun</a><sup>1</sup>,</span>
-              <span class="author-block">
                 Liangjun Xing<sup>4</sup>,</span>
               <span class="author-block">
                 Zhile Yang<sup>2</sup>,</span>
               <span class="author-block">
                 Yuanjun Guo<sup>2</sup>,</span>
               <span class="author-block">
-                <a href="https://www.liuyebin.com/" target="_blank">Yebin Liu</a><sup>4</sup>,</span>
+                <a href="https://yunliansun.github.io/">Yunlian Sun</a><sup>1†</sup>,</span>
               <span class="author-block">
-                Jinhui Tang<sup>5</sup></span>
+                <a href="https://www.liuyebin.com/" target="_blank">Yebin Liu</a><sup>4</sup></span>
             </div>
 
             <div class="is-size-6 publication-authors">
-              <span class="author-block">* Equal Contribution (Co-first Authors)</span>
+              <span class="author-block">* Equal Contribution &nbsp;&nbsp; † Corresponding Author</span>
             </div>
 
             <div class="is-size-5 publication-authors">
-              <span class="author-block"><sup>1</sup>Nanjing University of Science and Technology</span>
-              <span class="author-block"><sup>2</sup>Shenzhen Institutes of Advanced Technology, CAS</span>
-              <span class="author-block"><sup>3</sup>Beijing Normal University</span>
-              <span class="author-block"><sup>4</sup>Tsinghua University</span>
-              <span class="author-block"><sup>5</sup>Nanjing Forestry University</span>
+              <span class="author-block"><sup>1</sup>School of Computer Science and Engineering, Nanjing University of Science and Technology</span>
+              <span class="author-block"><sup>2</sup>Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences</span>
+              <span class="author-block"><sup>3</sup>School of Artificial Intelligence, Beijing Normal University</span>
+              <span class="author-block"><sup>4</sup>Department of Automation, Tsinghua University</span>
             </div>
 
             <div class="column has-text-centered">
@@ -104,7 +101,7 @@
 
                 <!-- PDF Link. -->
                 <span class="link-block">
-                  <a href="https://arxiv.org/abs/2604.18557v1"
+                  <a href="https://arxiv.org/abs/2604.18557v2"
                     class="external-link button is-normal is-rounded is-dark">
                     <span class="icon">
                       <i class="fas fa-file-pdf"></i>
@@ -155,7 +152,7 @@
           <h2 class="title is-2">Abstract</h2>
           <div class="content has-text-justified">
             <p>
-              Controllable cooperative humanoid manipulation is a fundamental yet challenging problem for embodied intelligence, due to severe data scarcity, complexities in multi-agent coordination, and limited generalization across objects. In this paper, we present <b>SynAgent</b>, a unified framework that enables scalable and physically plausible cooperative manipulation by leveraging <i>Solo-to-Cooperative Agent Synergy</i> to transfer skills from single-agent human-object interaction to multi-agent human-object-human scenarios. To maintain semantic integrity during motion transfer, we introduce an <i>interaction-preserving retargeting method</i> based on an Interact Mesh constructed via Delaunay tetrahedralization, which faithfully maintains spatial relationships among humans and objects. Building upon this refined data, we propose a <i>single-agent pretraining and adaptation paradigm</i> that bootstraps synergistic collaborative behaviors from abundant single-human data through decentralized training and multi-agent PPO. Finally, we develop a <i>trajectory-conditioned generative policy</i> using a conditional VAE, trained via multi-teacher distillation from motion imitation priors to achieve stable and controllable object-level trajectory execution. Extensive experiments demonstrate that SynAgent significantly outperforms existing baselines in both cooperative imitation and trajectory-conditioned control, while generalizing across diverse object geometries. Codes and data will be available after publication.
+              Controllable cooperative humanoid manipulation is a fundamental yet challenging problem for embodied intelligence, due to severe data scarcity, complexities in multi-agent coordination, and limited generalization across objects. In this paper, we present <b>SynAgent</b>, a unified framework that enables scalable and physically plausible cooperative manipulation by leveraging <i>Solo-to-Cooperative Agent Synergy</i> to transfer skills from single-agent human-object interaction to multi-agent human-object-human scenarios. To maintain semantic integrity during motion transfer, we introduce an <i>interaction-preserving retargeting method</i> based on an Interact Mesh constructed via Delaunay tetrahedralization, which faithfully maintains spatial relationships among humans and objects. Building upon this refined data, we propose a <i>single-agent pretraining and adaptation paradigm</i> that distills synergistic collaborative behaviors from abundant single-human data through decentralized training and multi-agent PPO. Finally, we develop a <i>trajectory-conditioned generative policy</i> using a conditional VAE, trained via multi-teacher distillation from motion imitation priors to achieve stable and controllable object-level trajectory execution. Extensive experiments demonstrate that SynAgent significantly outperforms existing baselines in both cooperative imitation and trajectory-conditioned control, while generalizing across diverse object geometries. Codes and data will be available after publication.
             </p>
           </div>
         </div>
@@ -183,7 +180,7 @@
       <div class="column is-two-thirds">
         <h2 class="title is-2">Demo Video</h2>
           <div>
-            <video width="90%" src="videos/synagent.mp4" type="video/mp4" autoplay controls muted loop></video>
+            <video width="90%" src="videos/synagent_demo.mp4" type="video/mp4" autoplay controls muted loop></video>
           </div>
       </div>
     </div>
@@ -195,7 +192,7 @@
       <h2 class="title">BibTeX</h2>
       <pre><code>@article{yao2026synagent,
   title={SynAgent: Generalizable Cooperative Humanoid Manipulation via Solo-to-Cooperative Agent Synergy},
-  author={Yao, Wei and Ma, Haohan and Zhang, Hongwen and Sun, Yunlian and Xing, Liangjun and Yang, Zhile and Guo, Yuanjun and Liu, Yebin and Tang, Jinhui},
+  author={Yao, Wei and Ma, Haohan and Zhang, Hongwen and Xing, Liangjun and Yang, Zhile and Guo, Yuanjun and Sun, Yunlian and Liu, Yebin},
   journal={arXiv preprint arXiv:2604.18557},
   year={2026}
 }
