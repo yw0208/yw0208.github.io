@@ -1,237 +1,132 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="description"
-    content="PhysiInter: Integrating Physical Mapping for High-Fidelity Human Interaction Generation">
-  <meta name="keywords"
-    content="PhysiInter: Integrating Physical Mapping for High-Fidelity Human Interaction Generation, SMPL">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PhysiInter: Integrating Physical Mapping for High-Fidelity Human Interaction Generation
-  </title>
-
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
-
-  <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="./static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="./static/js/fontawesome.all.min.js"></script>
-  <script src="./static/js/bulma-carousel.min.js"></script>
-  <script src="./static/js/bulma-slider.min.js"></script>
-  <script src="./static/js/index.js"></script>
+  <title data-zh="PhysiInter：融合物理映射的高保真人体交互动作生成">PhysiInter: Integrating Physical Mapping for High-Fidelity Human Interaction Generation</title>
+  <meta name="description" data-zh-content="PhysiInter：融合物理映射的高保真人体交互动作生成" content="PhysiInter: Integrating Physical Mapping for High-Fidelity Human Interaction Generation">
+  <meta name="keywords" content="PhysiInter: Integrating Physical Mapping for High-Fidelity Human Interaction Generation, SMPL">
+  <link rel="icon" href="../assets/mark.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/paper.css">
+  <script defer src="../assets/language.js"></script>
+  <script defer src="../assets/site.js"></script>
+  <script defer src="../assets/paper.js"></script>
 </head>
-
-<body>
-
-  <nav class="navbar" role="navigation" aria-label="main navigation">
-    <div class="navbar-brand">
-      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-      </a>
-    </div>
-    <div class="navbar-menu">
-      <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
-        <a class="navbar-item" href="https://yw0208.github.io">
-          <span class="icon">
-            <i class="fas fa-home"></i>
-          </span>
-        </a>
-
-        <div class="navbar-item has-dropdown is-hoverable">
-          <a class="navbar-link">
-            More Research
-          </a>
-        </div>
+<body class="paper-page">
+  <a class="skip" href="#main" data-zh="跳至正文">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-bar">
+      <a class="brand" href="../index.html#home" aria-label="Wei Yao home" data-zh-label="姚维的个人主页"><img src="../assets/mark.svg" alt="Wei Yao" data-zh-alt="姚维" width="80" height="38"></a>
+      <nav id="nav" aria-label="Main" data-zh-label="主导航">
+        <a href="../index.html#home" data-zh="首页">Home</a>
+        <a href="../index.html#highlights" data-zh="研究亮点">Highlights</a>
+        <a href="../index.html#projects" data-zh="研究与项目">Research &amp; Projects</a>
+        <a href="../index.html#about" data-zh="关于我">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="language-switch" type="button" lang="zh-CN" aria-label="切换到中文" hidden>
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg>
+          <span>中文</span>
+        </button>
+        <a class="contact" aria-label="Get in touch" data-zh-label="联系我" href="mailto:wei.yao@njust.edu.cn"><svg class="icon mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg> <span data-zh="联系我">Get in touch</span></a>
       </div>
-
+      <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation" data-zh-label="切换导航菜单"><svg class="icon menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
     </div>
-  </nav>
-
-
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">PhysiInter: Integrating Physical Mapping for High-Fidelity Human Interaction Generation</h1>
-            <div class="is-size-3 publication-authors">
-              <span class="author-block"></span>
-            </div>
-
-            <div class="is-size-5 publication-authors">
-              <span class="author-block">
-                <a href="https://github.com/yw0208" target="_blank">Wei Yao</a><sup>1</sup>,</span>
-              <span class="author-block">
-                <a href="https://yunliansun.github.io/">Yunlian Sun</a><sup>1</sup>,</span>
-              <span class="author-block">
-                <a href="https://scholar.google.com/citations?user=apzLhpMAAAAJ&hl=en" target="_blank">Chang Liu</a><sup>2</sup>,</span>
-              <span class="author-block">
-                <a href="https://zhanghongwen.cn" target="_blank">Hongwen Zhang</a><sup>2</sup>,</span>
-              <span class="author-block">
-                <a href="https://imag-njust.net/">Jinhui Tang</a><sup>1</sup></span>
-            </div>
-
-            <div class="is-size-5 publication-authors">
-              <span class="author-block"><sup>1</sup>Nanjing University of Science and Technology</span>
-              <span class="author-block"><sup>2</sup>Beijing Normal University</span>
-            </div>
-
-            <!-- <div class="is-size-3 publication-authors">
-                 <span class="author-block">Check out our new project page <a href="https://www.liuyebin.com/pymaf-x" target="_blank"><i>here</i></a>
-                 </span>
-            </div> -->
-            <div class="column has-text-centered">
-              <div class="publication-links">
-
-                <!-- PDF Link. -->
-                <span class="link-block">
-                  <a href="https://arxiv.org/abs/2506.07456"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="ai ai-arxiv"></i>
-                    </span>
-                    <span>arXiv</span>
-                  </a>
-                </span>
-
-                <!-- Code Link. -->
-                <span class="link-block">
-                  <a href="https://github.com/yw0208/PhysiInter" class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-
-              </div>
-            </div>
-          </div>
-        </div>
+  </header>
+  <main class="paper-main" id="main">
+    <header class="paper-heading">
+      <p class="kicker" data-zh="人体动作生成">Human Motion Generation</p>
+      <h1><span data-zh="PhysiInter：">PhysiInter:</span> <b data-zh="融合物理映射的高保真人体交互动作生成">Integrating Physical Mapping for High-Fidelity Human Interaction Generation</b></h1>
+      <p class="published-title" data-only="zh" lang="en">PhysiInter: Integrating Physical Mapping for High-Fidelity Human Interaction Generation</p>
+      <div class="authors" lang="en">
+        <span><a href="https://github.com/yw0208" target="_blank" rel="noopener">Wei Yao</a><sup>1</sup>,</span>
+        <span><a href="https://yunliansun.github.io/">Yunlian Sun</a><sup>1</sup>,</span>
+        <span><a href="https://scholar.google.com/citations?user=apzLhpMAAAAJ&amp;hl=en" target="_blank" rel="noopener">Chang Liu</a><sup>2</sup>,</span>
+        <span><a href="https://zhanghongwen.cn" target="_blank" rel="noopener">Hongwen Zhang</a><sup>2</sup>,</span>
+        <span><a href="https://imag-njust.net/">Jinhui Tang</a><sup>1</sup></span>
       </div>
-    </div>
-  </section>
-
-
-
-
-  <section class="hero teaser">
-    <div class="hero-body">
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-8">
-          <!-- <video id="teaser" autoplay muted loop height="100%">
-          <source src="https://teaser.mp4"
-                  type="video/mp4">
-        </video> -->
-          <img width=90% src="https://yw0208.github.io/images/firstcomparison.png" class="center">
-          <h2 class="subtitle has-text-centered">
-          </h2>
-        </div>
+      <div class="affiliations">
+        <span data-zh="南京理工大学"><sup>1</sup>Nanjing University of Science and Technology</span>
+        <span data-zh="北京师范大学"><sup>2</sup>Beijing Normal University</span>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-
-      <!-- Abstract. -->
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-two-thirds">
-          <h2 class="title is-2">Abstract</h2>
-          <div class="content has-text-justified">
-            <p>
-              —Driven by advancements in motion capture and generative artificial intelligence, leveraging large-scale MoCap datasets to train generative models for synthesizing diverse, realistic human motions has become a promising research direction. However, existing motion-capture techniques and generative models often neglect physical constraints, leading to artifacts such as interpenetration, sliding, and floating. These issues are exacerbated in multi-person motion generation, where complex interactions are involved. To address these limitations, we introduce physical mapping, integrated throughout the human interaction generation pipeline. Specifically, motion imitation within a physics-based simulation environment is used to project target motions into a physically valid space. The resulting motions are adjusted to adhere to real-world physics constraints while retaining their original semantic meaning. This mapping not only improves MoCap data quality but also directly informs post-processing of generated motions. Given the unique interactivity of multi-person scenarios, we propose a tailored motion representation framework. Motion Consistency (MC) and Marker-based Interaction (MI) loss functions are introduced to improve model performance. Experiments show our method achieves impressive results in generated human motion quality, with a 3%–89% improvement in physical fidelity.
-            </p>
-          </div>
-        </div>
+      <div class="resources">
+        <a href="https://arxiv.org/abs/2506.07456"><svg class="icon paper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h10l4 4v16H5zM14 2v6h5M9 12h6m-6 4h5"/></svg> arXiv</a>
+        <a href="https://github.com/yw0208/PhysiInter" data-zh="代码"><svg class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.1c-3.24.7-3.92-1.39-3.92-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.27 3.39.97.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.49.12-3.08 0 0 .98-.31 3.2 1.18a11.2 11.2 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.64 1.59.24 2.78.12 3.08.75.81 1.2 1.84 1.2 3.11 0 4.45-2.71 5.44-5.3 5.72.42.36.79 1.07.79 2.16v3.12c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> Code</a>
+        <a href="#videos" data-zh="演示视频"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 9 5 3-5 3z"/></svg> Video</a>
+        <a href="#BibTeX"><svg class="icon down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg> BibTeX</a>
       </div>
-    </div>
-    <!--/ Abstract. -->
-    <p></p>
-    <br>
-    <section class="hero teaser">
-      <div class="hero-body">
-        <div class="columns is-centered has-text-centered">
-          <div class="column is-8">
-            <!-- <video id="teaser" autoplay muted loop height="100%">
-          <source src="https://teaser.mp4"
-                  type="video/mp4">
-        </video> -->
-            <img width=90% src="https://yw0208.github.io/physiinter/files/pipeline_pic.png" class="center">
-          </div>
-        </div>
+    </header>
+
+    <figure class="teaser">
+      <img src="../images/firstcomparison.png" width="1781" height="1042" fetchpriority="high" decoding="async"
+           alt="Single-person and two-person motion sequences comparing physical mapping with prior methods." data-zh-alt="通过单人和双人动作序列对比物理映射与已有方法的效果。">
+    </figure>
+
+    <section id="abstract">
+      <h2 data-zh="摘要">Abstract</h2>
+      <p data-only="en">
+        —Driven by advancements in motion capture and generative artificial intelligence, leveraging
+        large-scale MoCap datasets to train generative models for synthesizing diverse, realistic human
+        motions has become a promising research direction. However, existing motion-capture techniques
+        and generative models often neglect physical constraints, leading to artifacts such as
+        interpenetration, sliding, and floating. These issues are exacerbated in multi-person motion
+        generation, where complex interactions are involved. To address these limitations, we introduce
+        physical mapping, integrated throughout the human interaction generation pipeline. Specifically,
+        motion imitation within a physics-based simulation environment is used to project target motions
+        into a physically valid space. The resulting motions are adjusted to adhere to real-world physics
+        constraints while retaining their original semantic meaning. This mapping not only improves MoCap
+        data quality but also directly informs post-processing of generated motions. Given the unique
+        interactivity of multi-person scenarios, we propose a tailored motion representation framework.
+        Motion Consistency (MC) and Marker-based Interaction (MI) loss functions are introduced to
+        improve model performance. Experiments show our method achieves impressive results in generated
+        human motion quality, with a 3%–89% improvement in physical fidelity.
+      </p>
+      <div data-only="zh">
+        <p>随着动作捕捉和生成式人工智能的发展，利用大规模动作捕捉数据集训练生成模型，已经成为合成多样、真实人体动作的重要研究方向。然而，现有动作捕捉技术和生成模型常常忽略物理约束，导致身体相互穿透、滑步和悬空等问题。在涉及复杂交互的多人动作生成中，这些问题更加突出。</p>
+        <p>我们将物理映射引入人体交互动作生成的各个环节。在物理仿真环境中，我们通过动作模仿将目标动作映射到符合物理规律的动作空间，使调整后的动作既满足真实世界的物理约束，又保留原有语义。物理映射既可以改善动作捕捉数据的质量，也能直接用于生成动作的后处理。</p>
+        <p>针对多人场景的交互特点，我们设计了专门的动作表示框架，并引入动作一致性（MC）损失和基于标记点的交互（MI）损失来提高模型性能。实验表明，该方法能够生成高质量的人体动作，物理保真度提升了 3% 至 89%。</p>
       </div>
     </section>
 
-    <!-- Paper video. -->
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-two-thirds">
-          <h3 align="center" style="margin-top:40px;" class="title is-4">Comparison with SOTA Work<sup>[1, 2]</sup></h3>
-          <div class="content has-text-centered">
-            <video id="replay-video" controls muted width="90%">
-              <source src="files/demo.mp4" type="video/mp4">
-            </video>
-          </div>
-      </div>
-    </div>
-    <!--/ Paper video. -->
-  </section>
+    <section id="method">
+      <h2 data-zh="方法概览">Method Overview</h2>
+      <img src="files/pipeline_pic.png" width="1730" height="674" loading="lazy" decoding="async"
+           alt="Physical mapping, imitation and text-conditioned motion generation in PhysiInter." data-zh-alt="PhysiInter 的物理映射、动作模仿和文本条件动作生成流程。">
+    </section>
 
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX</h2>
-      <pre><code>@article{yao2025p,
-        title={PhysiInter: Integrating Physical Mapping for High-Fidelity Human Interaction Generation},
-        author={Yao, Wei and Sun, Yunlian and Liu, Chang and Zhang, Hongwen and Tang, Jinhui},
-        journal={arXiv preprint arXiv:2506.07456},
-        year={2025}
-      }
-  </code></pre>
-    </div>
+    <section id="videos">
+      <h2 data-zh="与先进方法的对比">Comparison with SOTA Work<sup>[1, 2]</sup></h2>
+      <video id="replay-video" src="files/demo.mp4" poster="../assets/posters/physiinter/demo.webp" width="1600" height="900" aria-label="PhysiInter comparison with InterGen and Human Motion Diffusion Model" data-zh-label="PhysiInter 与 InterGen、Human Motion Diffusion Model 的对比" controls playsinline muted loop preload="none"></video>
+    </section>
 
-  </section>
+    <section id="BibTeX">
+      <h2>BibTeX</h2>
+      <pre lang="en"><code>@article{yao2025p,
+  title={PhysiInter: Integrating Physical Mapping for High-Fidelity Human Interaction Generation},
+  author={Yao, Wei and Sun, Yunlian and Liu, Chang and Zhang, Hongwen and Tang, Jinhui},
+  journal={arXiv preprint arXiv:2506.07456},
+  year={2025}
+}</code></pre>
+    </section>
 
-  <section class="section" id="Reference">
-    <div class="container content">
-      <h2 class="title">Reference</h2>
-      <p>
-        [1] Liang H, Zhang W, Li W, et al. Intergen: Diffusion-based multi-human motion generation under complex interactions[J]. International Journal of Computer Vision, 2024, 132(9): 3463-3483.
-      </p>
-      <p>
-        [2] Tevet G, Raab S, Gordon B, et al. Human motion diffusion model[J]. arXiv preprint arXiv:2209.14916, 2022.
-      </p>
-    </div>
-  </section>
+    <section id="references">
+      <h2 id="Reference" data-zh="参考文献">Reference</h2>
+      <p lang="en">[1] Liang H, Zhang W, Li W, et al. Intergen: Diffusion-based multi-human motion generation under complex interactions[J]. International Journal of Computer Vision, 2024, 132(9): 3463-3483.</p>
+      <p lang="en">[2] Tevet G, Raab S, Gordon B, et al. Human motion diffusion model[J]. arXiv preprint arXiv:2209.14916, 2022.</p>
+    </section>
 
-  <footer class="footer">
-    <!--   <div class="container">
-    <div class="content has-text-centered">
-      <a class="icon-link" href="https://arxiv.org/pdf/2103.16507.pdf" target="_blank">
-        <i class="fas fa-file-pdf"></i>
-      </a>
-      <a class="icon-link" href="https://github.com/HongwenZhang/PyMAF" class="external-link" target="_blank">
-        <i class="fab fa-github"></i>
-      </a>
-    </div> -->
-    <div align="center" class="container">
-      <div class="columns is-centered">
-        <div class="content">
-          The website template is borrowed from <a href="https://nerfies.github.io" target="_blank">nerfies</a>. Thanks
-          to the original authors.
-        </div>
-      </div>
+    <div class="related" role="navigation" aria-label="More research" data-zh-label="更多研究项目">
+      <a href="../hosig/index.html"><small data-zh="← 上一个项目">← Previous project</small>HOSIG</a>
+      <a href="../w-hmr/index.html"><small data-zh="下一个项目 →">Next project →</small>W-HMR</a>
     </div>
-    </div>
+    <p class="credit"><span data-zh="本页模板参考自">The website template is borrowed from </span><a href="https://nerfies.github.io" target="_blank" rel="noopener">nerfies</a><span data-zh="，感谢原作者。">. Thanks to the original authors.</span></p>
+  </main>
+  <footer class="site-footer wrap">
+    <a class="signature" data-zh="姚维" href="../index.html#home">Wei Yao <span data-zh="Wei Yao">姚维</span></a>
+    <a href="mailto:wei.yao@njust.edu.cn">wei.yao@njust.edu.cn</a>
+    <a href="https://github.com/yw0208" target="_blank" rel="noopener">GitHub <svg class="icon up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+    <a class="top-link" href="#top" data-zh="回到顶部">Back to top <svg class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
   </footer>
-
 </body>
-
 </html>

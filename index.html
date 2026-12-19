@@ -1,362 +1,256 @@
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-  <title>Wei Yao's Home Page</title>
-  <style media="screen" type="text/css">
-    html,
-    body,
-    div,
-    span,
-    applet,
-    object,
-    iframe,
-    h1,
-    h2,
-    h3,
-    h4,
-    h5,
-    h6,
-    p,
-    blockquote,
-    pre,
-    a,
-    abbr,
-    acronym,
-    address,
-    big,
-    cite,
-    code,
-    del,
-    dfn,
-    em,
-    font,
-    img,
-    ins,
-    kbd,
-    q,
-    s,
-    samp,
-    small,
-    strike,
-    strong,
-    sub,
-    tt,
-    var,
-    dl,
-    dt,
-    dd,
-    ol,
-    ul,
-    li,
-    fieldset,
-    form,
-    label,
-    legend,
-    table,
-    caption,
-    tbody,
-    tfoot,
-    thead,
-    tr,
-    th,
-    td {
-      border: 0pt none;
-      font-family: inherit;
-      font-size: 100%;
-      font-style: inherit;
-      font-weight: inherit;
-      margin: 0pt;
-      outline-color: invert;
-      outline-style: none;
-      outline-width: 0pt;
-      padding: 0pt;
-      vertical-align: baseline;
-    }
-
-    a {
-      color: #1772d0;
-      text-decoration: none;
-    }
-
-    a:focus,
-    a:hover {
-      color: #f09228;
-      text-decoration: none;
-    }
-
-    a.paper {
-      font-weight: bold;
-      font-size: 12pt;
-    }
-
-    b.paper {
-      font-weight: bold;
-      font-size: 12pt;
-    }
-
-    * {
-      margin: 0pt;
-      padding: 0pt;
-    }
-
-    body {
-      position: relative;
-      margin: 3em auto 2em auto;
-      width: 810px;
-      font-family: Lato, Verdana, Helvetica, sans-serif;
-      font-size: 14px;
-      /*background: #eee;*/
-    }
-
-    h2 {
-      font-family: Lato, Verdana, Helvetica, sans-serif;
-      font-size: 15pt;
-      font-weight: 700;
-    }
-
-    h3 {
-      font-family: Lato, Verdana, Helvetica, sans-serif;
-      font-size: 16px;
-      font-weight: 700;
-    }
-
-    h4 {
-      font-family: Lato, Verdana, Helvetica, sans-serif;
-      font-size: 20px;
-      font-weight: 700;
-    }
-
-    strong {
-      font-family: Lato, Verdana, Helvetica, sans-serif;
-      font-size: 13px;
-    }
-
-    alert {
-      font-family: Lato, Verdana, Helvetica, sans-serif;
-      font-size: 13px;
-      font-weight: bold;
-      color: #FF0000;
-    }
-
-    ul {
-      list-style: circle;
-    }
-
-    img {
-      border: none;
-    }
-
-    li {
-      padding-bottom: 0.5em;
-      margin-left: 1.4em;
-    }
-
-    strong,
-    b {
-      font-weight: bold;
-    }
-
-    em,
-    i {
-      font-style: italic;
-    }
-
-    div.section {
-      clear: both;
-      margin-bottom: 1.5em;
-      /*background: #eee;*/
-    }
-
-    div.spanner {
-      clear: both;
-    }
-
-    div.paper {
-      clear: both;
-      margin-top: 0.5em;
-      margin-bottom: 1em;
-      border: 1px solid #ddd;
-      background: #fff;
-      padding: 1em 1em 1em 1em;
-    }
-
-    div.paper div {
-      padding-left: 230px;
-    }
-
-    img.paper {
-      margin-bottom: 0.5em;
-      float: left;
-      width: 200px;
-    }
-
-    span.blurb {
-      font-style: italic;
-      display: block;
-      margin-top: 0.75em;
-      margin-bottom: 0.5em;
-    }
-
-    pre,
-    code {
-      font-family: 'Lucida Console', 'Andale Mono', 'Courier', monospaced;
-      margin: 1em 0;
-      padding: 0;
-    }
-
-    div.paper pre {
-      font-size: 0.9em;
-    }
-  </style>
-  <!-- <style>md-block { white-space: pre; font-family: monospace; }</style>
-<script type="module" src="https://md-block.verou.me/md-block.js"></script> -->
-
-
-  <script type="text/javascript" src="js/hidebib.js"></script>
-
-  <link href="http://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet"
-    type="text/css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-zh="姚维 Wei Yao · 以人为中心的人工智能">Wei Yao 姚维 · Human-Centric AI</title>
+  <meta name="description" data-zh-content="姚维，南京理工大学博士研究生，现于理想汽车实习。研究方向包括三维人体重建、人体动作生成和具身智能。" content="Wei Yao — Ph.D. student at Nanjing University of Science and Technology. 3D human reconstruction, human motion generation, and embodied intelligence.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/home.css">
+  <script defer src="assets/language.js"></script>
+  <script defer src="assets/site.js"></script>
+  <script defer src="assets/home.js"></script>
+  <script defer src="assets/vendor/three.min.js"></script>
+  <script defer src="assets/motion.js"></script>
 </head>
-
 <body>
-
-  <div style="margin-bottom: 1em; border-bottom: 1px solid #ddd; background-color: #fff; padding: 1em; height: 160px;">
-    <div style="margin: 0 auto; width: 80%; line-height: 130%;">
-      <img title="zhw" style="float: left; padding-right: 1.5em; height: 160px;" src="images/yw.jpg" />
-      <div style="padding-left: 1em; vertical-align: top; height: 250px;">
-        <span style="font-size: 22pt; line-height: 130%;">Wei Yao</span><br />
-        <span style="font-size: 18pt; line-height: 130%;">姚维</span><br />
-        <span></span> <br />
-        <span>Nanjing University of Science and Technology</span><br />
-        <a href="https://github.com/yw0208" target="_blank">GitHub<img style="height: 7pt;" src="images/link.png" /></a>
-        <a href="mailto:wei.yao@njust.edu.cn" style="margin-left: 10px;">wei.yao@njust.edu.cn</a>
+  <a class="skip" href="#main" data-zh="跳至正文">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-bar">
+      <a class="brand" href="#home" aria-label="Wei Yao home" data-zh-label="姚维的个人主页"><img src="assets/mark.svg" alt="Wei Yao" data-zh-alt="姚维" width="80" height="38"></a>
+      <nav id="nav" aria-label="Main" data-zh-label="主导航">
+        <a href="#home" data-zh="首页">Home</a>
+        <a href="#highlights" data-zh="研究亮点">Highlights</a>
+        <a href="#projects" data-zh="研究与项目">Research &amp; Projects</a>
+        <a href="#about" data-zh="关于我">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="language-switch" type="button" lang="zh-CN" aria-label="切换到中文" hidden>
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg>
+          <span>中文</span>
+        </button>
+        <a class="contact" aria-label="Get in touch" data-zh-label="联系我" href="mailto:wei.yao@njust.edu.cn"><svg class="icon mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg> <span data-zh="联系我">Get in touch</span></a>
       </div>
+      <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation" data-zh-label="切换导航菜单"><svg class="icon menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
     </div>
-  </div>
-
-  <div style="clear: both;"><!-- page div -->
-
-
-    <div class="section">
-      <h2>About Me</h2>
-      <div id="about-en">
-				<p style="text-align: justify;">
-					Hi there! 😄 I am currently a Ph.D. student supervised by <a href="https://imag-njust.net/">Prof. Jinhui Tang</a> at Nanjing University of Science and Technology (NJUST), and I am currently an intern at Robot Lab, Horizon Robotics, where I work on research in generative motion control.
-
-          My research focuses on <span style="color: red; font-weight: bold;">human-centric AI technologies</span>, including 3D human reconstruction, digital human motion generation, and embodied intelligence, aiming to bridge the gap between virtual humans and real-world interactions.
-
-          Driven by the vision of creating lifelike digital humans and intelligent embodied agents, I explore cutting-edge motion synthesis, and human-scene understanding techniques. My work strives to advance both theoretical frameworks and practical applications for next-generation human-computer interaction.
-
-          I embrace the values of <span style="text-decoration: underline; font-weight: bold; color: rgb(128, 0, 128);">rigorous exploration🔬, cross-disciplinary collaboration🤝, and translational innovation💡</span>. Passionate about transforming academic insights into impactful solutions, I actively seek to contribute to open-source communities and industrial applications.
-
-          <span style="color: red; font-weight: bold;"><em>I am open to research collaborations, academic discussions, and industrial projects — feel free to reach out via email!</em></span> ✨
-                    
-        </p>
-        <!-- 新增科研经历 -->
-      <h2 style="margin-top: 1.5em;">Research Experience</h2>
-      <ul  style="font-size: 14px; margin-top: 1em;">
-          <li><strong style="font-size: 14px;">2026.03 - Present</strong>&ensp;&ensp;Intern at Horizon Robotics</li>
-          <li><strong style="font-size: 14px;">2024.07 - 2026.01</strong>&ensp;&ensp;Research Intern at Tsinghua University</li>
-          <li><strong style="font-size: 14px;">2021.09 - Present</strong>&ensp;&ensp;Ph.D. Student at Nanjing University of Science and Technology</li>
-      </ul>
-      </div>
-			</div>
-    </div>
-
-    <br />
-
-    <h4 id="reports">Embodied Intelligence</h4>
-
-
-    <div class="paper" id="SynAgent">
-      <img class="paper" title="SynAgent: Generalizable Cooperative Humanoid Manipulation via Solo-to-Cooperative Agent Synergy" src="images/synagent.jpg" />
-      <div>
-        <a class="paper" onclick="_gaq.push(['_trackEvent', 'Pub', 'Download', 'synagent2026']);" href="synagent"
-          target="_blank">SynAgent: Generalizable Cooperative Humanoid Manipulation via Solo-to-Cooperative Agent Synergy</a><br />
-        <strong>Wei Yao</strong>*, Haohan Ma*, Hongwen Zhang, Liangjun Xing, Zhile Yang, Yuanjun Guo, Yunlian Sun†, Yebin Liu<br />
-        <a href="synagent" target="_blank" onclick="_gaq.push(['_trackEvent', 'synagent2026']);">project page</a>
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <h4 id="reports">Human Motion Generation</h4>
-
-    <div class="paper" id="HOSIG">
-      <img class="paper" title="HOSIG: Full-Body Human-Object-Scene Interaction Generation with Hierarchical Scene Perception" src="images/hosig.jpg" />
-      <div>
-        <a class="paper" onclick="_gaq.push(['_trackEvent', 'Pub', 'Download', 'hmrsurvey2022']);" href="hosig"
-          target="_blank">HOSIG: Full-Body Human-Object-Scene Interaction Generation with Hierarchical Scene Perception</a><br />
-          <br><em><i>Association for the Advancement of Artificial Intelligence (<strong>AAAI</strong>)</i>, 2026</em><br />
-        <strong>Wei Yao</strong>, Yunlian Sun, Hongwen Zhang, Yebin Liu, Jinhui Tang<br />
-        <a href="hosig" target="_blank" onclick="_gaq.push(['_trackEvent', 'pymaf2021']);">project page</a>
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <div class="paper" id="PhysiInter">
-      <img class="paper" title="PhysiInter: Integrating Physical Mapping for High-Fidelity Human Interaction Generation" src="images/firstcomparison.png" />
-      <div>
-        <a class="paper" onclick="_gaq.push(['_trackEvent', 'Pub', 'Download', 'hmrsurvey2022']);" href="physiinter"
-          target="_blank">PhysiInter: Integrating Physical Mapping for High-Fidelity Human Interaction Generation</a><br />
-        <strong>Wei Yao</strong>, Yunlian Sun, Chang Liu, Hongwen Zhang, Jinhui Tang<br />
-        <a href="physiinter" target="_blank" onclick="_gaq.push(['_trackEvent', 'pymaf2021']);">project page</a>
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-
-    <div class="paper" id="FG-MDM">
-        <img class="paper" title="FG-MDM: Towards Zero-Shot Human Motion Generation via ChatGPT-Refined Descriptions" src="images/fg-mdm.jpg" />
-        <div>
-          <a class="paper" onclick="_gaq.push(['_trackEvent', 'Pub', 'Download', 'fgmdm2024']);" href="https://sx0207.github.io/fg-mdm/"
-            target="_blank">FG-MDM: Towards Zero-Shot Human Motion Generation via ChatGPT-Refined Descriptions</a><br />
-          <br><em><i>International Conference on Pattern Recognition (<strong>ICPR</strong>)</i>, 2024</em><br />
-          Xu Shi, <strong>Wei Yao</strong>, Chuanchen Luo, Junran Peng, Hongwen Zhang, Yunlian Sun<br />
-          <a href="https://sx0207.github.io/fg-mdm/" target="_blank" onclick="_gaq.push(['_trackEvent', 'fgmdm2024']);">project page</a>
+  </header>
+  <main id="main" class="wrap">
+    <section id="home" class="hero" aria-labelledby="name">
+      <div class="intro">
+        <p class="kicker" data-zh="以人为中心的人工智能">Human-Centric AI</p>
+        <h1 id="name" data-zh="姚维">Wei Yao<span data-zh="Wei Yao">姚维</span></h1>
+        <p class="role" data-only="en">Ph.D. Student at <abbr title="Nanjing University of Science and Technology">NJUST</abbr> <span>·</span> Intern at Li Auto</p>
+        <p class="role" data-only="zh">南京理工大学博士研究生 <span>·</span> 理想汽车实习生</p>
+        <p class="focus" data-zh="我主要研究三维人体重建、人体动作生成和具身智能。">My research focuses on 3D human reconstruction, human motion generation, and embodied intelligence.</p>
+        <div class="actions">
+          <a class="primary" href="#highlights" data-zh="查看研究成果">Explore research <svg class="icon down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+          <a class="github-link" href="https://github.com/yw0208" target="_blank" rel="noopener"><svg class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.1c-3.24.7-3.92-1.39-3.92-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.27 3.39.97.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.49.12-3.08 0 0 .98-.31 3.2 1.18a11.2 11.2 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.64 1.59.24 2.78.12 3.08.75.81 1.2 1.84 1.2 3.11 0 4.45-2.71 5.44-5.3 5.72.42.36.79 1.07.79 2.16v3.12c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> GitHub <svg class="icon up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
         </div>
-        <div class="spanner"></div>
-    </div>
-    
-    <h4 id="reports">Human Motion Capture</h4>
-
-
-    <div class="paper" id="W-HMR">
-      <img class="paper" title="W-HMR: Monocular Human Mesh Recovery in World Space with Weak-Supervised Calibration"
-        src="images/w-hmr.png" />
-      <div>
-        <a class="paper" onclick="_gaq.push(['_trackEvent', 'Pub', 'Download', 'hmrsurvey2022']);" href="w-hmr"
-          target="_blank">W-HMR: Monocular Human Mesh Recovery in World Space with Weak-Supervised Calibration</a><br />
-        <strong>Wei Yao</strong>, Hongwen Zhang, Yunlian Sun, Yebin Liu, Jinhui Tang<br />
-        <a href="w-hmr" target="_blank" onclick="_gaq.push(['_trackEvent', 'pymaf2021']);">project page</a>
       </div>
-      <div class="spanner"></div>
-    </div>
-
-    <div class="paper" id="STAF">
-      <img class="paper" title="STAF: 3D Human Mesh Recovery from Video with Spatio-Temporal Alignment Fusion"
-        src="images/staf.png" />
-      <div>
-        <a class="paper" onclick="_gaq.push(['_trackEvent', 'Pub', 'Download', 'hmrsurvey2022']);" href="staf"
-          target="_blank">STAF: 3D Human Mesh Recovery from Video with Spatio-Temporal Alignment Fusion</a><br />
-        <br><em><i>IEEE Transactions on Circuits and Systems for Video Technology (<strong>T-CSVT</strong>)</i>,
-          2024</em><br />
-        <strong>Wei Yao</strong>, Hongwen Zhang, Yunlian Sun, Jinhui Tang<br />
-        <a href="staf" target="_blank" onclick="_gaq.push(['_trackEvent', 'pymaf2021']);">project page</a>
+      <div class="motion" role="group" aria-label="Interactive humanoid illustration" data-zh-label="交互式人形机器人">
+        <div class="viewport">
+          <img class="still" width="1172" height="950" src="assets/robot.webp" alt="A white humanoid robot waving" data-zh-alt="正在挥手的白色人形机器人">
+          <canvas tabindex="0" aria-label="3D humanoid. Drag or use left and right arrow keys to rotate. Double click to reset." data-zh-label="三维人形机器人。拖动或按左右方向键旋转，双击复位。"></canvas>
+          <span class="hint" data-zh="拖动旋转"><svg class="icon orbit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8C4 8.6 1.5 10 1.5 12s4.7 4.5 10.5 4.5S22.5 14 22.5 12 20 8.6 16 8M6 5l3 3-3 3M12 3v18" /></svg> Drag to rotate</span>
+        </div>
+        <div class="motion-panel">
+          <div class="modes" role="group" aria-label="Motion" data-zh-label="机器人动作">
+            <button aria-pressed="true" data-motion="wave" data-zh="挥手">Wave</button>
+            <button aria-pressed="false" data-motion="walk" data-zh="行走">Walk</button>
+            <button aria-pressed="false" data-motion="run" data-zh="跑步">Run</button>
+          </div>
+          <button class="playback" aria-label="Pause motion"><svg class="icon pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="4" d="M8 6v12M16 6v12"/></svg><svg class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" d="m6 4 13 8-13 8z"/></svg></button>
+        </div>
       </div>
-      <div class="spanner"></div>
-    </div>
+    </section>
 
-    <br />
+    <section class="block" id="highlights">
+      <div class="section-head">
+        <h2 data-zh="研究亮点">Research highlights</h2>
+        <a class="text-link" href="#projects" data-zh="全部项目">All projects <svg class="icon down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+      </div>
+      <div class="highlights">
+        <article class="highlight">
+          <a href="https://horizonrobotics.github.io/robot_lab/holomotion_2/assets/rally_50_70.mp4?v=bgblur-20261130-1" target="_blank" rel="noopener">
+            <video aria-label="G1 Table Tennis preview" data-zh-label="G1 乒乓球对打预览" width="800" height="450" loop muted playsinline preload="none" poster="assets/previews/g1-table-tennis.webp" src="assets/previews/g1-table-tennis.mp4"></video>
+            <div class="caption"><h3 data-zh="G1 乒乓球对打">G1 Table Tennis</h3><svg class="icon up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+            <p data-zh="在地平线，宇树 G1 人形机器人与真人选手进行乒乓球多回合对打。">A table tennis rally between a human player and the Unitree G1 at Horizon Robotics.</p>
+          </a>
+          <button type="button" class="playback" aria-label="Play G1 Table Tennis preview"><svg class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" d="m6 4 13 8-13 8z"/></svg><svg class="icon pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="4" d="M8 6v12M16 6v12"/></svg></button>
+        </article>
+        <article class="highlight">
+          <a href="synagent/index.html">
+            <video aria-label="SynAgent preview" data-zh-label="SynAgent预览" width="800" height="450" loop muted playsinline preload="none" poster="assets/previews/synagent.webp" src="assets/previews/synagent.mp4"></video>
+            <div class="caption"><h3>SynAgent</h3><svg class="icon up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+            <p data-zh="基于单智能体技能迁移的可泛化人形机器人协同操作">Generalizable Cooperative Humanoid Manipulation via Solo-to-Cooperative Agent Synergy</p>
+          </a>
+          <button type="button" class="playback" aria-label="Play SynAgent preview"><svg class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" d="m6 4 13 8-13 8z"/></svg><svg class="icon pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="4" d="M8 6v12M16 6v12"/></svg></button>
+        </article>
+        <article class="highlight">
+          <a href="hosig/index.html">
+            <video aria-label="HOSIG preview" data-zh-label="HOSIG预览" width="800" height="450" loop muted playsinline preload="none" poster="assets/previews/hosig.webp" src="assets/previews/hosig.mp4"></video>
+            <div class="caption"><h3>HOSIG</h3><svg class="icon up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+            <p data-zh="基于分层场景感知的人体–物体–场景全身交互动作生成">Full-Body Human-Object-Scene Interaction Generation with Hierarchical Scene Perception</p>
+          </a>
+          <button type="button" class="playback" aria-label="Play HOSIG preview"><svg class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" d="m6 4 13 8-13 8z"/></svg><svg class="icon pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="4" d="M8 6v12M16 6v12"/></svg></button>
+        </article>
+        <article class="highlight">
+          <a href="staf/index.html">
+            <video aria-label="STAF preview" data-zh-label="STAF预览" width="800" height="450" loop muted playsinline preload="none" poster="assets/previews/staf.webp" src="assets/previews/staf.mp4"></video>
+            <div class="caption"><h3>STAF</h3><svg class="icon up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+            <p data-zh="基于时空对齐融合的视频三维人体网格重建">3D Human Mesh Recovery from Video with Spatio-Temporal Alignment Fusion</p>
+          </a>
+          <button type="button" class="playback" aria-label="Play STAF preview"><svg class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" d="m6 4 13 8-13 8z"/></svg><svg class="icon pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="4" d="M8 6v12M16 6v12"/></svg></button>
+        </article>
+      </div>
+    </section>
 
-  </div>
+    <!-- Keep the former section anchor available for bookmarked links. -->
+    <div id="publications" aria-hidden="true"></div>
+    <section class="block" id="projects">
+      <div class="section-head">
+        <h2 data-zh="研究与项目">Research &amp; Projects</h2>
+        <div class="filters" role="group" aria-label="Filter research and projects" data-zh-label="筛选研究与项目">
+          <button aria-pressed="true" data-zh="全部">All</button>
+          <button aria-pressed="false" data-topic="industry" data-zh="工业项目">Industry Projects</button>
+          <button aria-pressed="false" data-topic="embodied" data-zh="具身智能">Embodied AI</button>
+          <button aria-pressed="false" data-topic="generation" data-zh="动作生成">Motion Generation</button>
+          <button aria-pressed="false" data-topic="capture" data-zh="动作捕捉">Motion Capture</button>
+        </div>
+      </div>
+      <div class="project-list" aria-live="polite">
+        <article id="G1" class="project" data-topics="industry embodied">
+          <a class="project-image demo-image" href="https://horizonrobotics.github.io/robot_lab/holomotion_2/assets/rally_50_70.mp4?v=bgblur-20261130-1" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img loading="lazy" src="assets/previews/g1-table-tennis.webp" alt=""></a>
+          <div>
+            <div class="topic" data-zh="工业项目 · 具身智能">Industry Project · Embodied Intelligence</div>
+            <h3><a href="https://horizonrobotics.github.io/robot_lab/holomotion_2/assets/rally_50_70.mp4?v=bgblur-20261130-1" target="_blank" rel="noopener" data-zh="宇树 G1 人形机器人乒乓球对打">Table Tennis with the Unitree G1 Humanoid</a></h3>
+            <p data-zh="地平线机器人实验室">Horizon Robotics · Robot Lab</p>
+            <div class="resource-links">
+              <a href="https://horizonrobotics.github.io/robot_lab/holomotion_2/assets/rally_50_70.mp4?v=bgblur-20261130-1" target="_blank" rel="noopener" data-zh="观看演示"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 9 5 3-5 3z"/></svg> Watch demo</a>
+            </div>
+          </div>
+        </article>
+        <article id="SynAgent" class="project" data-topics="embodied">
+          <a class="project-image" href="synagent/index.html" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/synagent.jpg" alt=""></a>
+          <div>
+            <div class="topic" data-zh="具身智能">Embodied Intelligence</div>
+            <h3><a href="synagent/index.html"><span data-only="zh">SynAgent：基于单智能体技能迁移的可泛化人形机器人协同操作</span><span class="published-title" lang="en">SynAgent: Generalizable Cooperative Humanoid Manipulation via Solo-to-Cooperative Agent Synergy</span></a></h3>
+            <p lang="en"><strong>Wei Yao</strong>*, Haohan Ma*, Hongwen Zhang, Liangjun Xing, Zhile Yang, Yuanjun Guo, Yunlian Sun†, Yebin Liu</p>
 
-  </div><!-- close page div -->
+            <div class="resource-links">
+              <a href="synagent/index.html" data-zh="项目主页">Project page <svg class="icon up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+              <a href="https://arxiv.org/abs/2604.18557v2" data-zh="论文"><svg class="icon paper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h10l4 4v16H5zM14 2v6h5M9 12h6m-6 4h5"/></svg> Paper</a>
+              <a href="https://github.com/yw0208/SynAgent" data-zh="代码"><svg class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.1c-3.24.7-3.92-1.39-3.92-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.27 3.39.97.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.49.12-3.08 0 0 .98-.31 3.2 1.18a11.2 11.2 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.64 1.59.24 2.78.12 3.08.75.81 1.2 1.84 1.2 3.11 0 4.45-2.71 5.44-5.3 5.72.42.36.79 1.07.79 2.16v3.12c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> Code</a>
+            </div>
+          </div>
+        </article>
+        <article id="HOSIG" class="project" data-topics="generation">
+          <a class="project-image" href="hosig/index.html" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/hosig.jpg" alt=""></a>
+          <div>
+            <div class="topic" data-zh="人体动作生成">Human Motion Generation</div>
+            <h3><a href="hosig/index.html"><span data-only="zh">HOSIG：基于分层场景感知的人体–物体–场景全身交互动作生成</span><span class="published-title" lang="en">HOSIG: Full-Body Human-Object-Scene Interaction Generation with Hierarchical Scene Perception</span></a></h3>
+            <p lang="en"><strong>Wei Yao</strong>, Yunlian Sun, Hongwen Zhang, Yebin Liu, Jinhui Tang</p>
+            <p class="venue" lang="en">Association for the Advancement of Artificial Intelligence (<strong>AAAI</strong>), 2026</p>
+            <div class="resource-links">
+              <a href="hosig/index.html" data-zh="项目主页">Project page <svg class="icon up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+              <a href="https://arxiv.org/abs/2506.01579" data-zh="论文"><svg class="icon paper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h10l4 4v16H5zM14 2v6h5M9 12h6m-6 4h5"/></svg> Paper</a>
+              <a href="https://github.com/yw0208/HOSIG" data-zh="代码"><svg class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.1c-3.24.7-3.92-1.39-3.92-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.27 3.39.97.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.49.12-3.08 0 0 .98-.31 3.2 1.18a11.2 11.2 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.64 1.59.24 2.78.12 3.08.75.81 1.2 1.84 1.2 3.11 0 4.45-2.71 5.44-5.3 5.72.42.36.79 1.07.79 2.16v3.12c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> Code</a>
+            </div>
+          </div>
+        </article>
+        <article id="PhysiInter" class="project" data-topics="generation">
+          <a class="project-image" href="physiinter/index.html" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/firstcomparison.png" alt=""></a>
+          <div>
+            <div class="topic" data-zh="人体动作生成">Human Motion Generation</div>
+            <h3><a href="physiinter/index.html"><span data-only="zh">PhysiInter：融合物理映射的高保真人体交互动作生成</span><span class="published-title" lang="en">PhysiInter: Integrating Physical Mapping for High-Fidelity Human Interaction Generation</span></a></h3>
+            <p lang="en"><strong>Wei Yao</strong>, Yunlian Sun, Chang Liu, Hongwen Zhang, Jinhui Tang</p>
 
-  <script xml:space="preserve" language="JavaScript">
-    hideallbibs();
-    hideallabs();
-  </script>
+            <div class="resource-links">
+              <a href="physiinter/index.html" data-zh="项目主页">Project page <svg class="icon up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+              <a href="https://arxiv.org/abs/2506.07456" data-zh="论文"><svg class="icon paper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h10l4 4v16H5zM14 2v6h5M9 12h6m-6 4h5"/></svg> Paper</a>
+              <a href="https://github.com/yw0208/PhysiInter" data-zh="代码"><svg class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.1c-3.24.7-3.92-1.39-3.92-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.27 3.39.97.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.49.12-3.08 0 0 .98-.31 3.2 1.18a11.2 11.2 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.64 1.59.24 2.78.12 3.08.75.81 1.2 1.84 1.2 3.11 0 4.45-2.71 5.44-5.3 5.72.42.36.79 1.07.79 2.16v3.12c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> Code</a>
+            </div>
+          </div>
+        </article>
+        <article id="FG-MDM" class="project" data-topics="generation">
+          <a class="project-image" href="https://sx0207.github.io/fg-mdm/" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/fg-mdm.jpg" alt=""></a>
+          <div>
+            <div class="topic" data-zh="人体动作生成">Human Motion Generation</div>
+            <h3><a href="https://sx0207.github.io/fg-mdm/"><span data-only="zh">FG-MDM：利用 ChatGPT 优化文本描述的零样本人体动作生成</span><span class="published-title" lang="en">FG-MDM: Towards Zero-Shot Human Motion Generation via ChatGPT-Refined Descriptions</span></a></h3>
+            <p lang="en">Xu Shi, <strong>Wei Yao</strong>, Chuanchen Luo, Junran Peng, Hongwen Zhang, Yunlian Sun</p>
+            <p class="venue" lang="en">International Conference on Pattern Recognition (<strong>ICPR</strong>), 2024</p>
+            <div class="resource-links">
+              <a href="https://sx0207.github.io/fg-mdm/" data-zh="项目主页">Project page <svg class="icon up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
 
+            </div>
+          </div>
+        </article>
+        <article id="W-HMR" class="project" data-topics="capture">
+          <a class="project-image" href="w-hmr/index.html" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/w-hmr.png" alt=""></a>
+          <div>
+            <div class="topic" data-zh="人体动作捕捉">Human Motion Capture</div>
+            <h3><a href="w-hmr/index.html"><span data-only="zh">W-HMR：基于弱监督相机标定的世界坐标系单目人体网格重建</span><span class="published-title" lang="en">W-HMR: Monocular Human Mesh Recovery in World Space with Weak-Supervised Calibration</span></a></h3>
+            <p lang="en"><strong>Wei Yao</strong>, Hongwen Zhang, Yunlian Sun, Yebin Liu, Jinhui Tang</p>
+
+            <div class="resource-links">
+              <a href="w-hmr/index.html" data-zh="项目主页">Project page <svg class="icon up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+              <a href="https://arxiv.org/abs/2311.17460v6" data-zh="论文"><svg class="icon paper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h10l4 4v16H5zM14 2v6h5M9 12h6m-6 4h5"/></svg> Paper</a>
+              <a href="https://github.com/yw0208/W-HMR" data-zh="代码"><svg class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.1c-3.24.7-3.92-1.39-3.92-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.27 3.39.97.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.49.12-3.08 0 0 .98-.31 3.2 1.18a11.2 11.2 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.64 1.59.24 2.78.12 3.08.75.81 1.2 1.84 1.2 3.11 0 4.45-2.71 5.44-5.3 5.72.42.36.79 1.07.79 2.16v3.12c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> Code</a>
+            </div>
+          </div>
+        </article>
+        <article id="STAF" class="project" data-topics="capture">
+          <a class="project-image" href="staf/index.html" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/staf.png" alt=""></a>
+          <div>
+            <div class="topic" data-zh="人体动作捕捉">Human Motion Capture</div>
+            <h3><a href="staf/index.html"><span data-only="zh">STAF：基于时空对齐融合的视频三维人体网格重建</span><span class="published-title" lang="en">STAF: 3D Human Mesh Recovery from Video with Spatio-Temporal Alignment Fusion</span></a></h3>
+            <p lang="en"><strong>Wei Yao</strong>, Hongwen Zhang, Yunlian Sun, Jinhui Tang</p>
+            <p class="venue" lang="en">IEEE Transactions on Circuits and Systems for Video Technology (<strong>T-CSVT</strong>), 2024</p>
+            <div class="resource-links">
+              <a href="staf/index.html" data-zh="项目主页">Project page <svg class="icon up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+              <a href="https://arxiv.org/abs/2401.01730" data-zh="论文"><svg class="icon paper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h10l4 4v16H5zM14 2v6h5M9 12h6m-6 4h5"/></svg> Paper</a>
+              <a href="https://github.com/yw0208/STAF" data-zh="代码"><svg class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.1c-3.24.7-3.92-1.39-3.92-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.27 3.39.97.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.49.12-3.08 0 0 .98-.31 3.2 1.18a11.2 11.2 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.64 1.59.24 2.78.12 3.08.75.81 1.2 1.84 1.2 3.11 0 4.45-2.71 5.44-5.3 5.72.42.36.79 1.07.79 2.16v3.12c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="about">
+      <h2 data-zh="关于我">About Me</h2>
+      <div class="profile" id="about-en">
+        <div>
+          <img class="portrait" width="591" height="827" src="images/yw_pro.jpg" loading="lazy" alt="Wei Yao" data-zh-alt="姚维">
+          <a class="text-link" href="mailto:wei.yao@njust.edu.cn"><svg class="icon mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg> wei.yao@njust.edu.cn</a>
+        </div>
+        <div class="bio">
+          <p data-only="en">I’m a <strong>Ph.D. student</strong> at Nanjing University of Science and Technology (NJUST), advised by <a href="https://imag-njust.net/">Prof. Jinhui Tang</a>. I currently intern at <strong>Li Auto</strong>. My previous internships were at Tsinghua University and Horizon Robotics’ Robot Lab, where I worked on generative motion control and robot table tennis.</p>
+          <p data-only="zh">我是姚维，<strong>南京理工大学博士研究生</strong>，师从<a href="https://imag-njust.net/">唐金辉教授</a>，目前在<strong>理想汽车</strong>实习。此前，我曾在清华大学和地平线机器人实验室实习。在地平线期间，我参与了生成式运动控制研究和人形机器人乒乓球项目。</p>
+          <p data-only="en">I study <strong>3D human reconstruction, human motion generation, and embodied intelligence</strong>. My goal is to help <strong>robots learn from human movement</strong> so they can interact naturally with people and their surroundings.</p>
+          <p data-only="zh">我研究<strong>三维人体重建、人体动作生成和具身智能</strong>。我希望<strong>机器人能从人的动作中学习</strong>，自然地与人和周围环境互动。</p>
+          <div class="interests" role="group" aria-label="Interests" data-zh-label="兴趣爱好">
+            <span data-zh="看书"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Reading</span>
+            <span data-zh="游戏"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h8q4 0 5 6l1 5q0 5-6-1H8q-6 6-6 1l1-5q1-6 5-6Z M6 11h4m-2-2v4m7-1h.3m2-2h.3"/></svg>Gaming</span>
+            <span data-zh="健身"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12h10M4 7h3v10H4zM17 7h3v10h-3zM1.5 10v4m21-4v4"/></svg>Fitness</span>
+            <span data-zh="徒步"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 11 4l9 16H2Zm5-9 3 2 3-3 3 3m-1-2 2-3 6 12h-3"/></svg>Hiking</span>
+          </div>
+          <h3 data-zh="科研经历">Research Experience</h3>
+          <ul>
+            <li><time data-zh="2026.12 至今">2026.12 - Present</time><span data-zh="理想汽车 · 实习生">Intern at Li Auto</span></li>
+            <li><time>2026.03 - 2026.09</time><span data-zh="地平线 · 实习生">Intern at Horizon Robotics</span></li>
+            <li><time>2024.07 - 2026.01</time><span data-zh="清华大学 · 科研实习生">Research Intern at Tsinghua University</span></li>
+            <li><time data-zh="2021.09 至今">2021.09 - Present</time><span data-zh="南京理工大学 · 博士研究生">Ph.D. Student at Nanjing University of Science and Technology</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <a class="signature" data-zh="姚维" href="#home">Wei Yao <span data-zh="Wei Yao">姚维</span></a>
+    <a href="mailto:wei.yao@njust.edu.cn">wei.yao@njust.edu.cn</a>
+    <a href="https://github.com/yw0208" target="_blank" rel="noopener">GitHub <svg class="icon up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+    <a class="top-link" href="#top" data-zh="回到顶部">Back to top <svg class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
+  </footer>
 </body>
-
 </html>

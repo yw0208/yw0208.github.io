@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98 46">
+  <title>Wei Yao — why?</title>
+  <style>
+    .inset { stroke: #fa5526 }
+    .question { display: none }
+    #why:target .question { display: inline }
+    #why:target .stop { display: none }
+  </style>
+  <g id="why">
+    <path fill="#17191c" d="M1 6h9l1 16 8-16h7l2 16 7-16h10L31 33h-9l-2-15-8 15H4zM49 6h9l2 16 8-16h10L61 36c-3 5-7 7-13 7h-6l2-8h4c3 0 4-1 5-3l1-2z"/>
+    <path class="inset" d="M0 0v-14M0-5.5c.65-5.4 7.45-5.5 7.45-1.5V0"
+          transform="translate(36.9 31.65) skewX(-25) scale(1.12)"
+          fill="none" stroke-width="2.05" stroke-linecap="square"/>
+    <circle class="stop" cx="72.6" cy="29" r="4.05" fill="#fa5526"/>
+    <g class="question">
+      <path d="M81 11.5C82 3.1 96 3.3 94.3 10.7C93.2 15.6 85.1 15.4 84 21"
+            fill="none" stroke="#fa5526" stroke-width="5.2" stroke-linecap="round"/>
+      <circle cx="82" cy="29" r="4.05" fill="#fa5526"/>
+    </g>
+  </g>
+</svg>
