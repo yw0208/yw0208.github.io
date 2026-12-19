@@ -4,7 +4,7 @@
   font: italic 750 1.75em/1 'DM Sans', sans-serif;
   color: var(--accent);
   text-transform: lowercase;
-  letter-spacing: .035em;
+  letter-spacing: .13em;
 }
 .intro h1 { font-size: clamp(76px, 8.3vw, 124px); font-weight: 600; letter-spacing: -.073em; word-spacing: .045em; margin: 14px 0 20px -.054em; line-height: 1.02; }
 .intro h1 span { font: 500 .295em/1.2 'Microsoft YaHei', 'PingFang SC', sans-serif; margin-left: .66em; letter-spacing: .04em; white-space: nowrap; }
